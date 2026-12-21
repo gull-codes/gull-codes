@@ -1,16 +1,14 @@
-## Hi there 👋
+# Gull Kapoor
 
-<!--
-**gull-codes/gull-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science undergrad. Currently figuring things out, writing code, breaking things and occasionally getting them to work.
 
-Here are some ideas to get you started:
+### Currently exploring
+- Frontend development — HTML, CSS and JavaScript
+- Programming fundamentals — C++ and Java
+- Data structures and problem-solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **[Netflix Clone](https://github.com/gull-codes/Netflix-Clone)** — A recreation of the Netflix landing page using HTML and CSS.
+
+### A little more
+Learning by building, experimenting and getting comfortable with the fundamentals.
