@@ -1,4 +1,4 @@
- <h3>Computer science undergrad. Currently figuring things out, writing code, breaking things and occasionally getting them to work &#9749;</h3>
+ <h3>Computer science undergrad. Currently figuring things out, writing code, breaking things and occasionally getting them to work</h3>
 
 ## Tech Stack
 
